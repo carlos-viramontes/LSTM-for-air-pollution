@@ -1,0 +1,20 @@
+# Datos: pesados (hasta 74 MB) y propiedad del SIMA. Se regeneran con construir_base.py
+Raw Data/
+Base de datos/
+Norte
+
+# Python
+__pycache__/
+*.pyc
+venv*/
+.venv/
+
+# macOS
+.DS_Store
+
+# Archivos temporales de Excel
+~$*
+
+# Scripts viejos que no forman parte del proyecto
+example.py
+con_original.py
