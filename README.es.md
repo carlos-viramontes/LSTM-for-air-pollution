@@ -80,7 +80,7 @@ Para decidir cómo tratar los faltantes, escondí valores reales y los rellené 
 | `baselines.py` | Modelos de referencia: persistencia, misma hora de ayer, promedio típico, regresión ridge |
 | `experimentos.py` | Corre combinaciones de horizonte × vecinos × configuración con varias semillas y resume los resultados |
 
-El código está comentado a manera de tutorial: cada script explica qué hace cada paso y por qué, y los comandos de pandas, NumPy, matplotlib y PyTorch que usa.
+Cada script empieza con un docstring que describe qué hace, qué genera y cómo correrlo; las opciones de configuración al inicio de cada archivo están comentadas.
 
 ## Cómo reproducirlo
 

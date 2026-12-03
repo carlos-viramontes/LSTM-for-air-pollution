@@ -18,3 +18,6 @@ venv*/
 # Scripts viejos que no forman parte del proyecto
 example.py
 con_original.py
+
+# Versiones tutorial (muy comentadas), solo para uso personal
+tutorial/

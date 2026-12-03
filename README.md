@@ -82,7 +82,7 @@ To decide how to handle missing data, I hid real values, filled them with differ
 | `baselines.py` | Reference models: persistence, same hour yesterday, typical average, ridge regression |
 | `experimentos.py` | Runs combinations of horizon × neighbor mode × configuration over several seeds and summarizes the results |
 
-The code is commented in a tutorial style: each script explains what every step does and why, and the pandas, NumPy, matplotlib and PyTorch commands it uses.
+Each script starts with a docstring describing what it does, its outputs and how to run it; the settings at the top of each file are commented.
 
 ## How to reproduce
 
